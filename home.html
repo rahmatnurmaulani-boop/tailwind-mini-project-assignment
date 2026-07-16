@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D'Crumble</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Poppins", sans-serif;
+      }
+
+      @layer components {
+        .btn-primary {
+          @apply bg-rose-900 text-white px-6 py-2 rounded-2xl font-medium text-sm transition-all shadow-sm duration-200 hover:bg-rose-700 hover:shadow-lg hover:-translate-y-0.5;
+        }
+        .btn-outline {
+          @apply border border-rose-900 text-rose-900 px-6 py-2 rounded-2xl font-medium text-sm transition-colors duration-200 hover:bg-rose-900 hover:text-white hover:shadow-lg hover:-translate-y-0.5;
+        }
+        .btn-light {
+          @apply bg-white text-rose-900 px-6 py-3 rounded-md font-medium text-sm border-2 border-rose-500 drop-shadow-md transition-transform duration-200 hover:-translate-y-0.5;
+        }
+        .section-title {
+          @apply text-3xl font-semibold text-center text-rose-900 mb-10;
+        }
+        .card {
+          @apply bg-white border border-rose-200 rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-rose-300;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- header -->
+    <header
+      class="sticky top-0 z-50 bg-rose-100 border-b shadow-md border-rose-200"
+    >
+      <div
+        class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <div
+          class="font-extrabold text-lg text-rose-900 bg-white rounded-2xl px-4 py-1 border-2 border-yellow-500 drop-shadow-md"
+        >
+          D'<span class="font-bold text-rose-500">Crumble</span>
+        </div>
+        <nav
+          class="hidden md:flex items-center gap-8 text-md font-semibold text-rose-900"
+        >
+          <a
+            href="home.html"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Home</a
+          >
+          <a
+            href="produk.html"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Produk</a
+          >
+          <a
+            href="korporat.html"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Korporat</a
+          >
+          <a
+            href="#outletkami"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Outlet Kami</a
+          >
+          <a
+            href="#tentang"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >tentang</a
+          >
+        </nav>
+        <button class="btn-primary hidden hover:font-bold sm:inline-block">
+          Pesan Sekarang
+        </button>
+        <button class="md:hidden text-rose-700 text-sm font-medium">
+          &#9776;
+        </button>
+      </div>
+    </header>
+    <!-- hero -->
+    <hero>
+      <section
+        class="w-full mx-auto min-h-[500px] md:min-h-[600px] flex items-center px-6 md:px-12 py-16 md:py-24 bg-cover bg-center bg-no-repeat"
+        style="
+          background-image: url(&quot;assets/images/background-banner.webp&quot;);
+        "
+      >
+        <div class="max-w-lg text-center md:text-left">
+          <span
+            class="text-rose-600 font-medium bg-white rounded-2xl px-4 py-1 shadow-md"
+          >
+            Toko Bakery Favorit Keluarga
+          </span>
+
+          <h1
+            class="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold text-rose-800/70"
+          >
+            <span class="text-rose-900">D'</span
+            ><span class="text-rose-500">Crumble</span><br />ada untukmu<br />setiap
+            hari
+          </h1>
+
+          <p class="mt-6 font-semibold text-rose-900 text-base md:text-lg">
+            Roti yang pas di rasa, pas di harga, dan pas di hati. Hadir di 41
+            lokasi di dekatmu.
+          </p>
+          <div
+            class="flex flex-col md:flex-row items-center justify-center md:justify-start gap-4 mt-6"
+          >
+            <button class="btn-primary">Cari Outlet</button>
+            <button class="btn-outline">Download Katalog</button>
+          </div>
+        </div>
+      </section>
+      <!-- STAT -->
+      <section class="bg-rose-100 border-y shadow-md border-rose-200">
+        <div
+          class="max-w-6xl mx-auto flex flex-wrap justify-around text-center px-6 py-10 gap-6"
+        >
+          <div class="bg-white rounded-2xl px-5 py-4 shadow-md w-64 h-32">
+            <h3 class="text-3xl font-semibold text-rose-900">25 Outlet</h3>
+            <p class="text-sm text-rose-500 mt-1">
+              Di Muara Teweh, Puruk Cahu, Ampah, Palangka Raya, Banjarmasin,
+              Banjarbaru
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl px-5 py-4 shadow-md w-64 h-32">
+            <h3 class="text-3xl font-semibold text-rose-900">10 Tahun</h3>
+            <p class="text-sm text-rose-500 mt-1">menemani keluarga anda</p>
+          </div>
+          <div class="bg-white rounded-2xl px-5 py-4 shadow-md w-64 h-32">
+            <h3 class="text-3xl font-semibold text-rose-900">100.000+</h3>
+            <p class="text-sm text-rose-500 mt-1">
+              Kapasitas Produksi Roti/Hari.
+              <br />
+              Pas Untuk Pesanan Besar.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl px-5 py-4 shadow-md w-64 h-32">
+            <h3 class="text-3xl font-semibold text-rose-900">100%</h3>
+            <p class="text-sm text-rose-500 mt-1">tanpa bahan pengawet</p>
+          </div>
+        </div>
+      </section>
+      <!-- MENU FAVORITE -->
+      <section id="menu" class="max-w-6xl mx-auto px-6 py-24">
+        <h2 class="section-title">Menu Favorit</h2>
+        <div class="flex flex-wrap justify-center gap-6">
+          <div
+            class="card relative flex flex-col w-60 min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <span
+              class="absolute top-4 right-4 bg-rose-600 text-white text-[10px] px-2.5 py-1 rounded-full"
+            >
+              Best Seller
+            </span>
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-sm mb-2">Roti Hemat</h3>
+            <p class="text-xs text-rose-500 mb-4">
+              Bagi yang mau nikmat tanpa mikir dua kali
+            </p>
+            <button class="btn-primary font-semibold text-sm mt-auto">
+              Lihat Produk!
+            </button>
+          </div>
+          <div
+            class="card relative flex flex-col w-60 min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <span
+              class="absolute top-4 right-4 bg-rose-600 text-white text-[10px] px-2.5 py-1 rounded-full"
+            >
+              Baru
+            </span>
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-sm mb-2">
+              Roti Pilihan Istimewa
+            </h3>
+            <p class="text-xs text-rose-500 mb-4">
+              Yang lagi banyak dibicarakan tetangga
+            </p>
+            <button class="btn-primary font-semibold text-sm mt-auto">
+              Lihat Produk!
+            </button>
+          </div>
+          <div
+            class="card flex flex-col w-60 min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-sm mb-2">
+              Favorit Keluarga
+            </h3>
+            <p class="text-xs text-rose-500 mb-4">
+              Yang selalu dicari, yang selalu ada
+            </p>
+            <button class="btn-primary font-semibold text-sm mt-auto">
+              Lihat Produk!
+            </button>
+          </div>
+          <div
+            class="card flex flex-col w-60 min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-sm mb-2">
+              Special Pilihan Acara
+            </h3>
+            <p class="text-xs text-rose-500 mb-4">
+              Untuk momen yang pantas dirayakan
+            </p>
+            <button class="btn-primary font-semibold text-sm mt-auto">
+              Lihat Produk!
+            </button>
+          </div>
+        </div>
+      </section>
+    </hero>
+    <!-- JANJI KAMI -->
+    <section
+      class="max-w-5xl mx-auto bg-rose-900/100 text-center px-6 py-20 rounded-2xl"
+    >
+      <p class="text-2xs md:text-3xs font-semibold text-white">Janji Kami</p>
+      <h2 class="text-2xl md:text-3xl font-semibold text-white mb-3">
+        Garansi Tetangga Baik
+      </h2>
+      <p class="text-rose-300 mb-3">
+        Kalau ada yang tidak pas dengan produk atau layanan kami, langsung
+        bilang. Kami pasti bantu, entah ganti produk, kembalikan uangmu, atau
+        cari solusi yang membuatmu tenang.
+      </p>
+      <p class="text-2xs md:text-3xs font-semibold text-white mb-3">
+        ✓ Konsisten Kualitas ✓ Tanggung Jawab Penuh ✓ Halal Tersertifikasi ✓
+        LaRitta Care Siap Respons
+      </p>
+    </section>
+    <!-- Lokasi Outlet -->
+    <section class="bg-rose-100 text-center px-6 py-20 mt-24">
+      <p class="font-bold text-rose-900 mb-2">
+        Outlet<span class="ml-1 font-extrabold"
+          >D'<span class="text-rose-500">Crumble</span></span
+        >
+      </p>
+      <h2 class="text-2xl md:text-3xl font-extrabold text-rose-900 mb-3">
+        Tetangga di Setiap Sudut Kota
+      </h2>
+      <p class="text-rose-600 mb-8">
+        25 Outlet Di Muara Teweh, Puruk Cahu, Ampah, Palangka Raya, Banjarmasin,
+        Banjarbaru
+      </p>
+      <button class="btn-light">Lihat Lokasi Kafe</button>
+    </section>
+    <!-- FOOTER -->
+    <footer
+      id="kontak"
+      class="bg-rose-900 w-full mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 py-16"
+    >
+      <div class="max-w-md">
+        <div class="font-extrabold text-lg text-white mb-3">
+          D'Crumble</div>
+        <p class="text-sm leading-relaxed text-white">
+          Sejak 2020, D'Crumble hadir untuk menemani keseharian keluarga
+          Indonesia. Dengan 25 outlet dan layanan untuk pesanan personal,
+          corporate, hingga jumlah besar, kami ingin selalu jadi tetangga baik
+          yang siap membantu di setiap momen.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Menu</h4>
+        <div class="space-y-2">
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Cemilan Manis
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Cookies
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Donat Favorit
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Exclusive by D'Crumble
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Favorit Keluarga
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Jajanan Nusantara
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Produk Viral
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Roti Hemat
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Roti Pilihan Istimewa
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Spesial Pilihan Acara
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Tart Karakter
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Untuk yang Spesial
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            donat Favorit
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Whipping Tart Premium
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Whipping Tart Spesial
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">layanan</h4>
+        <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Pesanan Korporat
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Snack Box & Meeting
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Promo
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Karir
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Katalog
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Kontak
+          </a>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Hubungi Kami</h4>
+        <p class="text-sm text-white mb-2">Jl. **** No. ** Kota **** Indonesia</p>
+        <p class="text-sm text-white mb-2">hello@dcrumble.id</p>
+        <p class="text-sm text-white">+62 812 **** ****</p>
+      </div>
+    </footer>
+    <div
+      class="text-center border-t border-rose-200 text-xs text-rose-800 py-6"
+    >
+      © 2026 D'Crumble. Semua hak dilindungi.
+    </div>
+  </body>
+</html>

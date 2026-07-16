@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D'Crumble</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Poppins", sans-serif;
+      }
+
+      @layer components {
+        .btn-primary {
+          @apply bg-rose-900 text-white px-6 py-2 rounded-2xl font-medium text-sm transition-all shadow-sm duration-200 hover:bg-rose-700 hover:shadow-lg hover:-translate-y-0.5;
+        }
+        .btn-outline {
+          @apply border border-rose-900 text-rose-900 px-6 py-2 rounded-2xl font-medium text-sm transition-colors duration-200 hover:bg-rose-900 hover:text-white hover:shadow-lg hover:-translate-y-0.5;
+        }
+        .btn-light {
+          @apply bg-white text-rose-900 px-6 py-3 rounded-md font-medium text-sm border-2 border-rose-500 drop-shadow-md transition-transform duration-200 hover:-translate-y-0.5;
+        }
+        .section-title {
+          @apply text-3xl font-semibold text-center text-rose-900 mb-10;
+        }
+        .card {
+          @apply bg-white border border-rose-200 rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:border-rose-300;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- header -->
+    <header
+      class="sticky top-0 z-50 bg-rose-100 border-b shadow-md border-rose-200"
+    >
+      <div
+        class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <div
+          class="font-extrabold text-lg text-rose-900 bg-white rounded-2xl px-4 py-1 border-2 border-yellow-500 drop-shadow-md"
+        >
+          D'<span class="font-bold text-rose-500">Crumble</span>
+        </div>
+        <nav
+          class="hidden md:flex items-center gap-8 text-md font-semibold text-rose-900"
+        >
+          <a
+            href="home.html"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Home</a
+          >
+          <a
+            href="produk.html"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Produk</a
+          >
+          <a
+            href="korporat.html"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Korporat</a
+          >
+          <a
+            href="#outletkami"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >Outlet Kami</a
+          >
+          <a
+            href="#tentang"
+            class="hover:text-rose-600 hover:font-bold transition-colors"
+            >tentang</a
+          >
+        </nav>
+        <button class="btn-primary hidden hover:font-bold sm:inline-block">
+          Pesan Sekarang
+        </button>
+        <button class="md:hidden text-rose-700 text-sm font-medium">
+          &#9776;
+        </button>
+      </div>
+    </header>
+    <!-- CONTEN KATEGORI -->
+    <div
+      class="max-w-6xl mx-auto mt-8 mb-8 bg-white flex flex-col md:flex-row items-center gap-10 px-6"
+    >
+      <div class="flex-1 w-full">
+        <p class="font-bold text-2xl text-rose-900">
+          Layanan Korporat D'<span class="text-rose-500">Crumble</span>
+        </p>
+        <h1 class="font-extrabold text-3xl md:text-4xl text-rose-900 mt-4 mb-4">
+          Partner yang bisa Anda andalkan, bukan sekadar vendor roti.
+        </h1>
+        <p class="font-semibold text-rose-700 leading-relaxed mb-6">
+          Tersebar Di Muara Teweh, Puruk Cahu, Ampah, Palangka Raya,
+          Banjarmasin, Banjarbaru. Cari yang paling dekat di bawah, buka rute
+          lewat Google Maps, atau chat langsung untuk bantuan apa pun.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button class="btn-primary">Hubungi Tim Korporat</button>
+          <button class="btn-outline">Lihat Layanan Kami</button>
+        </div>
+      </div>
+      <div class="flex-1 w-full">
+        <div class="w-full h-64 md:h-80 bg-rose-100 rounded-2xl"></div>
+      </div>
+    </div>
+    <section class="bg-rose-900 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <!-- Header -->
+        <div class="text-center mb-10">
+          <p class="text-lg font-semibold text-rose-200 mb-2">
+            Layanan Corporate
+          </p>
+
+          <h2
+            class="text-2xl md:text-4xl font-extrabold text-white max-w-3xl mx-auto"
+          >
+            Partner yang bisa Anda andalkan, bukan sekadar vendor roti.
+          </h2>
+        </div>
+        <!-- Card Container -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div
+            class="card flex flex-col min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-lg mb-2">
+              Custom Snack Box
+            </h3>
+            <p class="text-xs text-rose-500 mb-4 leading-relaxed">
+              Buat acara kantor, kampus, atau wedding lebih istimewa dengan
+              Custom Design Box & Text LaRitta. Budget bisa disesuaikan, dan
+              kami siap 100.000+ pesanan setiap hari.
+            </p>
+          </div>
+          <div
+            class="card flex flex-col min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-lg mb-2">
+              Hampers & Parcel Instansi
+            </h3>
+            <p class="text-xs text-rose-500 mb-4 leading-relaxed">
+              Paket custom untuk relasi bisnis, agenda kantor, hari besar
+              nasional, atau apresiasi karyawan. Bisa dengan branding logo
+              perusahaan dan kartu ucapan personal.
+            </p>
+          </div>
+          <div
+            class="card flex flex-col min-h-80 p-5 bg-white rounded-2xl shadow-md"
+          >
+            <div class="w-full h-36 bg-rose-100 rounded-lg mb-4"></div>
+            <h3 class="font-semibold text-rose-900 text-lg mb-2">
+              Layanan Faktur Pajak
+            </h3>
+            <p class="text-xs text-rose-500 mb-4 leading-relaxed">
+              Sulit cari toko roti yang bisa terbitkan Faktur Pajak? LaRitta
+              siap menerbitkan Faktur Pajak resmi untuk setiap pesanan Anda,
+              layanan yang jarang Anda temukan di tempat lain.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CARA PEMESANAN -->
+    <section class="w-full bg-rose-100 py-16">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <p class="text-rose-900 font-extrabold text-2xl mb-2">Cara Pemesanan</p>
+        <h2 class="text-rose-900 font-extrabold text-3xl md:text-4xl mb-10">
+          Pesan Dalam 4 Langkah Sederhana
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white rounded-2xl border-2 border-rose-400 shadow-md p-6 text-left"
+          >
+            <p class="text-4xl font-extrabold text-rose-300 mb-4">01</p>
+            <h3 class="text-lg font-bold text-rose-900 mb-2">
+              Kirim Kebutuhan
+            </h3>
+            <p class="text-sm text-rose-500 leading-relaxed">
+              Info tanggal, jumlah pax, dan lokasi melalui WhatsApp.
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-2xl border-2 border-rose-400 shadow-md p-6 text-left"
+          >
+            <p class="text-4xl font-extrabold text-rose-300 mb-4">02</p>
+            <h3 class="text-lg font-bold text-rose-900 mb-2">Pilih Menu</h3>
+            <p class="text-sm text-rose-500 leading-relaxed">
+              Tim kami rekomendasikan paket sesuai budget dan acara.
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-2xl border-2 border-rose-400 shadow-md p-6 text-left"
+          >
+            <p class="text-4xl font-extrabold text-rose-300 mb-4">03</p>
+            <h3 class="text-lg font-bold text-rose-900 mb-2">
+              Konfirmasi Pesanan
+            </h3>
+            <p class="text-sm text-rose-500 leading-relaxed">
+              Terima ringkasan pesanan dan lakukan konfirmasi pembayaran.
+            </p>
+          </div>
+          <div
+            class="bg-white rounded-2xl border-2 border-rose-400 shadow-md p-6 text-left"
+          >
+            <p class="text-4xl font-extrabold text-rose-300 mb-4">04</p>
+            <h3 class="text-lg font-bold text-rose-900 mb-2">
+              Diantar Tepat Waktu
+            </h3>
+            <p class="text-sm text-rose-500 leading-relaxed">
+              Pesanan dikirim sesuai slot waktu ke titik pengambilan/acara.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- INFORMASI KONTAK -->
+    <section
+      class="max-w-5xl mx-auto mt-12 mb-12 bg-rose-900/100 text-center px-6 py-20 rounded-2xl"
+    >
+      <p class="text-2xs md:text-3xs font-semibold text-white">Hubungi Kami</p>
+      <h2 class="text-2xl md:text-3xl font-semibold text-white mb-3">
+        Butuh layanan korporat yang rapi dan tepat waktu?
+      </h2>
+      <p class="text-2xs md:text-3xs text-white mb-4">
+        Tim kami siap bantu kebutuhan meeting, event, dan langganan kantor Anda
+        dari awal hingga pengiriman.
+      </p>
+      <button class="btn-light">Hubungi Tim Korporat</button>
+    </section>
+    <!-- FOOTER -->
+    <footer
+      id="kontak"
+      class="bg-rose-900 w-full mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 px-6 py-16"
+    >
+      <div class="max-w-md">
+        <div class="font-extrabold text-lg text-white mb-3">D'Crumble</div>
+        <p class="text-sm leading-relaxed text-white">
+          Sejak 2020, D'Crumble hadir untuk menemani keseharian keluarga
+          Indonesia. Dengan 25 outlet dan layanan untuk pesanan personal,
+          corporate, hingga jumlah besar, kami ingin selalu jadi tetangga baik
+          yang siap membantu di setiap momen.
+        </p>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Menu</h4>
+        <div class="space-y-2">
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Cemilan Manis
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Cookies
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Donat Favorit
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Exclusive by D'Crumble
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Favorit Keluarga
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Jajanan Nusantara
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Produk Viral
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Roti Hemat
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Roti Pilihan Istimewa
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Spesial Pilihan Acara
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Tart Karakter
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Untuk yang Spesial
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            donat Favorit
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Whipping Tart Premium
+          </a>
+          <a
+            href="#"
+            class="block text-sm text-white hover:text-rose-500 transition-colors"
+          >
+            Whipping Tart Spesial
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">layanan</h4>
+        <a
+          href="#"
+          class="block text-sm text-white hover:text-rose-500 transition-colors"
+        >
+          Pesanan Korporat
+        </a>
+        <a
+          href="#"
+          class="block text-sm text-white hover:text-rose-500 transition-colors"
+        >
+          Snack Box & Meeting
+        </a>
+        <a
+          href="#"
+          class="block text-sm text-white hover:text-rose-500 transition-colors"
+        >
+          Promo
+        </a>
+        <a
+          href="#"
+          class="block text-sm text-white hover:text-rose-500 transition-colors"
+        >
+          Karir
+        </a>
+        <a
+          href="#"
+          class="block text-sm text-white hover:text-rose-500 transition-colors"
+        >
+          Katalog
+        </a>
+        <a
+          href="#"
+          class="block text-sm text-white hover:text-rose-500 transition-colors"
+        >
+          Kontak
+        </a>
+      </div>
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-3">Hubungi Kami</h4>
+        <p class="text-sm text-white mb-2">
+          Jl. **** No. ** Kota **** Indonesia
+        </p>
+        <p class="text-sm text-white mb-2">hello@dcrumble.id</p>
+        <p class="text-sm text-white">+62 812 **** ****</p>
+      </div>
+    </footer>
+    <div
+      class="text-center border-t border-rose-200 text-xs text-rose-800 py-6"
+    >
+      © 2026 D'Crumble. Semua hak dilindungi.
+    </div>
+  </body>
+</html>
